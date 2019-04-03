@@ -10,7 +10,7 @@ Quote is a Discord bot that allows users to easily quote messages, a feature tha
 
 ## Quoting: 
 
-### Quote with simple reaction:
+### Quote with a simple reaction:
 You can quote messages by reacting with 💬 (`:speech_balloon:`) to them (this feature needs to be enabled first by using the `>reactions` command).
 ***
 ### Using commands and replies:
